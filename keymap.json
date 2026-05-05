@@ -1,0 +1,128 @@
+// Zed keymap
+//
+// For information on binding keys, see the Zed
+// documentation: https://zed.dev/docs/key-bindings
+//
+// To see the default key bindings run `zed: open default keymap`
+// from the command palette.
+[
+  {
+    "context": "Workspace",
+    "bindings": {
+      // "shift shift": "file_finder::Toggle"
+    },
+  },
+  {
+    "context": "Editor && vim_mode == insert",
+    "bindings": {
+      // "j k": "vim::NormalBefore"
+    },
+  },
+  {
+    "context": "Dock || Terminal || Editor || Pane",
+    "bindings": {
+      // Window's motions
+      "ctrl-h": "workspace::ActivatePaneLeft",
+      "ctrl-l": "workspace::ActivatePaneRight",
+      "ctrl-k": "workspace::ActivatePaneUp",
+      "ctrl-j": "workspace::ActivatePaneDown",
+    },
+  },
+  {
+    "context": "AgentPanel > VimControl",
+    "bindings": {
+      "space m": "agent::ToggleModelSelector",
+
+      "space n": "agent::NewThread",
+
+      "space t": "agent::ToggleThinkingEffortMenu",
+    },
+  },
+  {
+    "context": "ProjectPanel && not_editing",
+    "bindings": {
+      "a": "project_panel::NewFile",
+      "A": "project_panel::NewDirectory",
+      "r": "project_panel::Rename",
+      "d": "project_panel::Delete",
+      "x": "project_panel::Cut",
+      "c": "project_panel::Copy",
+      "p": "project_panel::Paste",
+    },
+  },
+  {
+    "context": "GitPanel",
+    "bindings": {
+      "q": "git_panel::Close",
+    },
+  },
+  {
+    "context": "FileFinder",
+    "bindings": {
+      "ctrl-v": "pane::SplitRight",
+      "ctrl-s": "pane::SplitDown",
+    },
+  },
+  {
+    "context": "Editor && VimControl && !VimWaiting && !menu",
+    "bindings": {
+      // Git
+      "space g h s": "git::StageRange",
+      "space g h S": "git::StageFile",
+      "space g h u": "git::UnstageAndNext",
+      "space g h U": "git::UnstageFile",
+      "space g h r": "git::Restore",
+      "space g h R": "git::RestoreFile",
+      "space g h d": "editor::ToggleSelectedDiffHunks",
+      "space g h b": "editor::BlameHover",
+
+      // Jump to hunks
+      "] c": "editor::GoToHunk",
+      "[ c": "editor::GoToPreviousHunk",
+
+      // Jump to diagnostic
+      "] d": "editor::GoToDiagnostic",
+      "[ d": "editor::GoToPreviousDiagnostic",
+
+      // Code actions
+      "space c a": "editor::ToggleCodeActions",
+      "space c r": "editor::Rename",
+    },
+  },
+  {
+    "context": "Editor && showing_completions",
+    "bindings": {
+      "ctrl-y": "editor::ConfirmCompletion",
+    },
+  },
+  {
+    "context": "(Workspace && !Editor && !Terminal) || (Editor && VimControl)",
+    "bindings": {
+      // Agent
+      "space a t": "agent::Toggle",
+
+      // Search
+      // Open file finder
+      "space space": "file_finder::Toggle",
+      // Open recent project
+      "space f p": "projects::OpenRecent",
+      // Search in all the files
+      "space /": "workspace::NewSearch",
+
+      // Git
+      "space g g": "git_panel::Toggle",
+
+      // Buffer management
+      "space b a": "pane::CloseAllItems",
+      "space b d": "pane::CloseActiveItem",
+      "space b o": "pane::CloseOtherItems",
+      "space b r": "pane::CloseItemsToTheRight",
+      "space b l": "pane::CloseItemsToTheLeft",
+      "L": "pane::ActivateNextItem",
+      "H": "pane::ActivatePreviousItem",
+
+      // Toggle explorer
+      "space e": "workspace::ToggleLeftDock",
+    }
+  }
+]

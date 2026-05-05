@@ -1,0 +1,194 @@
+// Zed settings
+//
+// For information on how to configure Zed, see the Zed
+// documentation: https://zed.dev/docs/configuring-zed
+//
+// To see all of Zed's default settings without changing your
+// custom settings, run `zed: open default settings` from the
+// command palette (cmd-shift-p / ctrl-shift-p)
+{
+  "show_whitespaces": "trailing",
+  "indent_guides": {
+    "background_coloring": "disabled",
+    "coloring": "fixed"
+  },
+  "auto_update": false,
+  "git": {
+    "inline_blame": {
+      "enabled": false
+    }
+  },
+  "show_signature_help_after_edits": true,
+  "buffer_line_height": "comfortable",
+  "cli_default_open_behavior": "existing_window",
+  "title_bar": {
+    "show_sign_in": false
+  },
+  "auto_signature_help": false,
+  "format_on_save": "off",
+  "tabs": {
+    "file_icons": true
+  },
+  "agent_buffer_font_size": 12.5,
+  "agent_ui_font_size": 15.5,
+  "always_treat_brackets_as_autoclosed": true,
+  "proxy": "",
+  "preferred_line_length": 90,
+  "minimap": {
+    "max_width_columns": 90,
+  },
+  "project_panel": {
+    "dock": "left",
+  },
+  "which_key": {
+    "delay_ms": 0,
+    "enabled": true,
+  },
+  "agent": {
+    "default_profile": "ask",
+    "default_model": {
+      "effort": "medium",
+      "provider": "copilot_chat",
+      "model": "claude-sonnet-4.6",
+      "enable_thinking": true
+    },
+    "dock": "right",
+    "sidebar_side": "right",
+    "favorite_models": [],
+    "model_parameters": [],
+  },
+  "show_edit_predictions": false,
+  "disable_ai": false,
+  "terminal": {
+    "font_size": 12.5,
+  },
+  "semantic_tokens": "combined",
+  "telemetry": {
+    "diagnostics": false,
+    "metrics": false,
+  },
+  "vim_mode": true,
+  "agent_servers": {
+    "github-copilot-cli": {
+      "type": "registry",
+    },
+  },
+  "icon_theme": {
+    "mode": "light",
+    "light": "Colored Zed Icons Theme Dark",
+    "dark": "Zed (Default)"
+  },
+  "ui_font_size": 15.5,
+  "buffer_font_size": 12.5,
+  "buffer_font_features": {
+    "calt": false
+  },
+  "theme": {
+    "mode": "dark",
+    "light": "One Light",
+    "dark": "Tokyo Night Moon",
+  },
+  "wrap_guides": [90],
+  "languages": {
+    "CSS": {
+      "tab_size": 2,
+    },
+    "HTML": {
+      "tab_size": 2,
+    },
+    "JavaScript": {
+      "tab_size": 2,
+      "format_on_save": "on",
+      "formatter": "prettier",
+      "prettier": {
+        "allowed": true,
+      }
+    },
+    "JSON": {
+      "tab_size": 2,
+    },
+    "JSONC": {
+      "tab_size": 2,
+    },
+    "Lua": {
+      "tab_size": 2,
+    },
+    "TypeScript": {
+      "tab_size": 2,
+      "format_on_save": "on",
+      "formatter": "prettier",
+      "prettier": {
+        "allowed": true,
+      },
+    },
+    "TSX": {
+      "tab_size": 2,
+      "format_on_save": "on",
+      "formatter": "prettier",
+      "prettier": {
+        "allowed": true,
+      },
+    },
+  },
+  "global_lsp_settings": {
+    "semantic_token_rules": [
+      {
+        "token_type": "parameter",
+        "style": ["variable.parameter"],
+      },
+      {
+        "token_type": "interface",
+        "style": ["type.interface"],
+      },
+      {
+        "token_type": "struct",
+        "token_modifiers": ["defaultLibrary"],
+        "style": ["type.builtin"],
+      },
+      {
+        "token_type": "builtinType",
+        "style": ["type.builtin"],
+      },
+      {
+        "token_type": "selfTypeKeyword",
+        "style": ["variable.builtin"],
+      },
+      {
+        "token_type": "decorator",
+        "style": ["preproc"]
+      },
+      {
+        "token_type": "lifetime",
+        "style": ["type"]
+      },
+      {
+        "token_type": "enum",
+        "token_modifiers": ["defaultLibrary"],
+        "style": ["type.builtin"]
+      },
+      {
+        "token_type": "enumMember",
+        "token_modifiers": ["defaultLibrary"],
+        "style": ["type"]
+      },
+      {
+        "token_type": "enumMember",
+        "style": ["constant"]
+      },
+      {
+        "token_type": "macro",
+        "token_modifiers": ["defaultLibrary"],
+        "style": ["function.builtin"]
+      },
+      {
+        "token_type": "formatSpecifier",
+        "style": ["preproc"]
+      },
+      {
+        "token_type": "keyword",
+        "token_modifiers": ["async"],
+        "style": ["keyword.coroutine"]
+      },
+    ],
+  },
+}
